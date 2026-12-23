@@ -1,0 +1,21 @@
+﻿LEGENDA DONGHUA PT-BR
+
+INSTALAR (uma vez só)
+1. Abra no Chrome: chrome://extensions
+2. Ligue "Modo do desenvolvedor" (canto superior direito).
+3. Clique em "Carregar sem compactação" e escolha esta pasta (legenda-donghua).
+4. Recarregue as abas do YouTube que já estavam abertas.
+Não apague nem mude esta pasta de lugar: o Chrome usa os arquivos dela.
+
+USAR
+- Em vídeos que parecem donghua a legenda liga sozinha.
+- O botão PT, na barra do vídeo, liga e desliga. A escolha fica salva por canal.
+- Se aparecer um aviso pedindo um clique, clique na página: o Chrome vai baixar o tradutor (só na primeira vez).
+- O ícone da extensão abre as opções: tamanho, posição, idioma e origem.
+
+LIMITES
+- Se o vídeo não tem faixa de legenda nem texto gravado na imagem, não há o que traduzir.
+- A tradução é automática: nomes e termos de cultivo podem sair estranhos.
+- Para ler da imagem, use 720p ou mais.
+
+A leitura da imagem usa Tesseract.js (licença Apache 2.0, em lib/).
